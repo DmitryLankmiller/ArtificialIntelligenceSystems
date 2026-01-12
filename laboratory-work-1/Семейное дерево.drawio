@@ -1,0 +1,759 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram name="Страница — 1" id="lnXL-R8Z_xtHGaFh5T44">
+    <mxGraphModel dx="4264" dy="2854" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="arfdrzUoQZUci5kfuCmG-1" value="Дмитрий" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-460" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-2" value="Виктория Рожкова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="830" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-19" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="arfdrzUoQZUci5kfuCmG-3" target="arfdrzUoQZUci5kfuCmG-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-421.67341624841197" y="390.7643509428376" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-3" value="Сергей" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-503" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-17" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="arfdrzUoQZUci5kfuCmG-4" target="arfdrzUoQZUci5kfuCmG-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-376.7179882264861" y="396.7179882264859" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-4" value="Ольга" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-360" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-5" value="Владимир Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="830" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-6" value="Лиана Рожкова (Голубова)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="990" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-7" value="Александра Рожкова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="990" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-29" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-8" target="arfdrzUoQZUci5kfuCmG-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-35" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-8" target="arfdrzUoQZUci5kfuCmG-33" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-8" value="Татьяна" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1190" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-31" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-9" target="arfdrzUoQZUci5kfuCmG-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-34" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-9" target="arfdrzUoQZUci5kfuCmG-33" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-9" value="Пётр" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1350" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-10" value="Андрей&lt;br&gt;Бережной" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1190" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-38" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-11" target="arfdrzUoQZUci5kfuCmG-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-39" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-11" target="arfdrzUoQZUci5kfuCmG-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-11" value="Валентина" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1320" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-42" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-12" target="arfdrzUoQZUci5kfuCmG-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-43" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-12" target="arfdrzUoQZUci5kfuCmG-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-12" value="Александр" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1150" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-49" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-13" target="arfdrzUoQZUci5kfuCmG-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-60" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-13" target="arfdrzUoQZUci5kfuCmG-58" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-13" value="Раиса" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-360" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-48" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-14" target="arfdrzUoQZUci5kfuCmG-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-59" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-14" target="arfdrzUoQZUci5kfuCmG-58" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-14" value="Анатолий" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-520" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-53" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-15" target="arfdrzUoQZUci5kfuCmG-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-15" value="Анна" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-360" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-47" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-16" target="arfdrzUoQZUci5kfuCmG-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-16" value="Анна" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1240" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-21" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="arfdrzUoQZUci5kfuCmG-6" target="arfdrzUoQZUci5kfuCmG-2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="370" as="sourcePoint" />
+            <mxPoint x="740" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-23" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="arfdrzUoQZUci5kfuCmG-6" target="arfdrzUoQZUci5kfuCmG-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="360" as="sourcePoint" />
+            <mxPoint x="940" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-25" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="arfdrzUoQZUci5kfuCmG-5" target="arfdrzUoQZUci5kfuCmG-2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="609" y="365" as="sourcePoint" />
+            <mxPoint x="680" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-27" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="arfdrzUoQZUci5kfuCmG-5" target="arfdrzUoQZUci5kfuCmG-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="619" y="375" as="sourcePoint" />
+            <mxPoint x="690" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-33" value="Анастасия" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1350" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-46" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-45" target="arfdrzUoQZUci5kfuCmG-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-45" value="Василий" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1400" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-55" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-54" target="arfdrzUoQZUci5kfuCmG-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-54" value="Иван" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-520" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-62" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-58" target="arfdrzUoQZUci5kfuCmG-61" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-58" value="Наталья" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-930" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-61" value="Анастасия" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1010" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-66" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-63" target="arfdrzUoQZUci5kfuCmG-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-68" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-63" target="arfdrzUoQZUci5kfuCmG-67" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-63" value="Валентина Голубова (Гончарова)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-80" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-67" target="arfdrzUoQZUci5kfuCmG-79" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-67" value="Игорь Голубов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1490" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-130" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-69" target="arfdrzUoQZUci5kfuCmG-128" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-69" value="Виталий Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-77" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-70" target="arfdrzUoQZUci5kfuCmG-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-78" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-70" target="arfdrzUoQZUci5kfuCmG-67" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-70" value="Виктор Голубов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1340" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-72" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-71" target="arfdrzUoQZUci5kfuCmG-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-73" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-71" target="arfdrzUoQZUci5kfuCmG-69" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-71" value="Иван Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1030" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-75" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-74" target="arfdrzUoQZUci5kfuCmG-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-76" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-74" target="arfdrzUoQZUci5kfuCmG-69" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-74" value="Нина Рожкова (Хоменко)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="830" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-125" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-79" target="arfdrzUoQZUci5kfuCmG-124" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-79" value="Павел Голубов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1500" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-82" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-81" target="arfdrzUoQZUci5kfuCmG-79" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-81" value="Елена Голубова (Колганова)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1670" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-83" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-413" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-84" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="900" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-85" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1060" y="390" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-86" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-290" y="270" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-87" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-460" y="260" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-88" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-914" y="270" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-91" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-90" target="arfdrzUoQZUci5kfuCmG-61" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-90" value="Константин" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1060" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-92" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-964" y="390" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-93" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-987" y="270" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-94" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-1280" y="280" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-95" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-1110" y="270" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-96" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-1104" y="390" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-97" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-1290" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-102" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-98" target="arfdrzUoQZUci5kfuCmG-63" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-98" value="Мария Гончарова (Титова)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-101" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-99" target="arfdrzUoQZUci5kfuCmG-63" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-99" value="Василий Гончаров" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1370" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-105" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-100" target="arfdrzUoQZUci5kfuCmG-70" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-100" value="Арина Голубова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1530" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-104" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-103" target="arfdrzUoQZUci5kfuCmG-70" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-103" value="Никифор Голубов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1670" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-107" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-106" target="arfdrzUoQZUci5kfuCmG-99" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-106" value="Полина Гончарова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1430" y="-80" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-110" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-108" target="arfdrzUoQZUci5kfuCmG-98" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-108" value="Пётр Титов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="-80" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-111" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-109" target="arfdrzUoQZUci5kfuCmG-98" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-109" value="Наталья Титова (Клицова)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1140" y="-80" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-114" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-113" target="arfdrzUoQZUci5kfuCmG-74" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-164" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-113" target="arfdrzUoQZUci5kfuCmG-137" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-113" value="Григорий Хоменко" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="630" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-116" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-115" target="arfdrzUoQZUci5kfuCmG-99" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-115" value="Пётр Гончаров" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1570" y="-80" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-120" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-117" target="arfdrzUoQZUci5kfuCmG-109" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-117" value="Даниил Клицов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1140" y="-200" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-119" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-118" target="arfdrzUoQZUci5kfuCmG-108" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-118" value="Ефим Титов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="-200" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-126" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-121" target="arfdrzUoQZUci5kfuCmG-124" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-121" value="Евгения Голубова&amp;nbsp;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1670" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-124" value="Кирилл Голубов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1580" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-129" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-127" target="arfdrzUoQZUci5kfuCmG-128" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-127" value="Валентина Рожкова (Селезень)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-128" value="Ксения Рожкова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-134" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-131" target="arfdrzUoQZUci5kfuCmG-71" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-169" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-131" target="arfdrzUoQZUci5kfuCmG-167" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-131" value="Афанасий Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="910" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-133" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-132" target="arfdrzUoQZUci5kfuCmG-71" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BUkCQISaEcbaGgZyvAF1-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="arfdrzUoQZUci5kfuCmG-132" target="arfdrzUoQZUci5kfuCmG-167">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-132" value="Александра Рожкова (Дуюн) Прибор" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-136" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-135" target="arfdrzUoQZUci5kfuCmG-113" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="662.8218127283926" y="-0.9239993039450383" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-135" value="Пётр Хоменко" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="600" y="-80" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-145" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-137" target="arfdrzUoQZUci5kfuCmG-141" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-137" value="Александра _ (Хоменко)" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="680" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-140" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-154" target="arfdrzUoQZUci5kfuCmG-137" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="120.00000000000023" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-144" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-141" target="arfdrzUoQZUci5kfuCmG-142" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-141" value="Татьяна Кропоткина (_)" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="660" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-149" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-142" target="arfdrzUoQZUci5kfuCmG-148" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-142" value="Дарья Кропоткина" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="580" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-146" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-143" target="arfdrzUoQZUci5kfuCmG-142" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-143" value="Сергей Кропоткин" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-148" value="_" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="690" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-155" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-154" target="arfdrzUoQZUci5kfuCmG-74" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-154" value="Екатерина Хоменко" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="770" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-157" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-156" target="arfdrzUoQZUci5kfuCmG-131" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-156" value="Куприян Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="910" y="-80" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-159" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-158" target="arfdrzUoQZUci5kfuCmG-154" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-158" value="Денис" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="740" y="-80" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-163" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-160" target="arfdrzUoQZUci5kfuCmG-156" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-165" value="Приёмные" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" parent="arfdrzUoQZUci5kfuCmG-163" vertex="1" connectable="0">
+          <mxGeometry x="-0.0493" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-160" value="Елизавета Пригубигорилка" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="980" y="-200" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-162" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-161" target="arfdrzUoQZUci5kfuCmG-156" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-166" value="Приёмные" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" parent="arfdrzUoQZUci5kfuCmG-162" vertex="1" connectable="0">
+          <mxGeometry x="-0.3082" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-161" value="Савва Пригубигорилка" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="830" y="-200" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-176" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-167" target="arfdrzUoQZUci5kfuCmG-173" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-177" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-167" target="arfdrzUoQZUci5kfuCmG-172" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-167" value="Николай Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="344" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-174" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-168" target="arfdrzUoQZUci5kfuCmG-172" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-175" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-168" target="arfdrzUoQZUci5kfuCmG-173" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-168" value="Любовь Рожкова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="190" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-171" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-170" target="arfdrzUoQZUci5kfuCmG-168" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-170" value="Михаил" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="224" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-198" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-172" target="arfdrzUoQZUci5kfuCmG-183" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-199" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-172" target="arfdrzUoQZUci5kfuCmG-184" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-172" value="Сергей Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="54" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-178" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-173" target="arfdrzUoQZUci5kfuCmG-179" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-173" value="Александр Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="210" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-179" value="Евгения Рожков" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="430" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-181" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-180" target="arfdrzUoQZUci5kfuCmG-179" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-180" value="Светлана" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="350" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-185" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-182" target="arfdrzUoQZUci5kfuCmG-183" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-186" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-182" target="arfdrzUoQZUci5kfuCmG-184" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-182" value="Надежда Рожкова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-110" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-189" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-183" target="arfdrzUoQZUci5kfuCmG-188" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-183" value="Алина Рожкова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-194" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-184" target="arfdrzUoQZUci5kfuCmG-193" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-195" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-184" target="arfdrzUoQZUci5kfuCmG-192" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-184" value="Ольга Рожкова" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="140" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-190" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-187" target="arfdrzUoQZUci5kfuCmG-188" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-187" value="Александр" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-150" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-188" value="Денис" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-70" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-196" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-191" target="arfdrzUoQZUci5kfuCmG-192" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-197" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-191" target="arfdrzUoQZUci5kfuCmG-193" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-191" value="Сергей" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="284" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-192" value="Иван" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="300" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-193" value="Семён" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="120" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-209" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-201" target="arfdrzUoQZUci5kfuCmG-208" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-201" value="Людмила" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1000" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-203" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-202" target="arfdrzUoQZUci5kfuCmG-201" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-204" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-202" target="arfdrzUoQZUci5kfuCmG-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-202" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-960" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-206" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-205" target="arfdrzUoQZUci5kfuCmG-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-207" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-205" target="arfdrzUoQZUci5kfuCmG-201" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-205" value="Василий" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-1104" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-215" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-208" target="arfdrzUoQZUci5kfuCmG-213" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-208" value="Евгений" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-780" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-211" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-210" target="arfdrzUoQZUci5kfuCmG-208" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-210" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-840" y="160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-214" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" parent="1" source="arfdrzUoQZUci5kfuCmG-212" target="arfdrzUoQZUci5kfuCmG-213" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-212" value="Елена" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-650" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arfdrzUoQZUci5kfuCmG-213" value="Никита" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-770" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-1" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1046" y="270" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-2" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="900" y="260" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-3" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="910" y="150" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-4" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1116" y="150" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-5" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="980" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-6" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1156" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-7" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="996" y="-100" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-8" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1060" y="-220" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-9" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="900" y="-220" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-10" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1233" y="140" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-11" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1383" y="140" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-12" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1590" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-13" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1740" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-14" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-15" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1406" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-16" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1613" y="-90" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-17" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1470" y="-90" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-18" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1354" y="-100" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-19" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1206" y="-100" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-20" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1199" y="-220" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-21" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1363" y="-210" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-23" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="840" y="30" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-24" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="700" y="30" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-25" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="673" y="-90" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-26" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="806" y="-90" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-27" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1243" y="270" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-28" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1370" y="270" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-31" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1256" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-32" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1556" y="260" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-33" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1730" y="260" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-34" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1556" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-35" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1750" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-36" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="500" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-37" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="404" y="140" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-38" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="266" y="150" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-39" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="296" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-40" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="267" y="250" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-41" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="97" y="260" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-43" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-50" y="270" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-44" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="40" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-46" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="206" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-47" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-104" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-49" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="360" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-50" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="150" y="500" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-51" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="370" y="500" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-52" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-27" y="500" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-53" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="430" y="260" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-54" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="480" y="380" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-55" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-1130" y="140" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-56" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-1274" y="140" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-57" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-1320" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-58" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-1184" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-59" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-470" y="130" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lpZtSdyW8yAyksUBQcmi-60" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="-280" y="140" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BUkCQISaEcbaGgZyvAF1-3" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-447" y="30" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BUkCQISaEcbaGgZyvAF1-4" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-310" y="30" width="34" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BUkCQISaEcbaGgZyvAF1-5" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-1034" y="20" width="34" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

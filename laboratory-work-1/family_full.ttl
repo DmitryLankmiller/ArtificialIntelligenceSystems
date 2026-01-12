@@ -1,0 +1,435 @@
+@prefix : <http://example.org/family#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Person a owl:Class .
+:Male a owl:Class ; rdfs:subClassOf :Person .
+:Female a owl:Class ; rdfs:subClassOf :Person .
+:Event a owl:Class .
+:BirthEvent a owl:Class ; rdfs:subClassOf :Event .
+:DeathEvent a owl:Class ; rdfs:subClassOf :Event .
+:MarriageEvent a owl:Class ; rdfs:subClassOf :Event .
+:DivorceEvent a owl:Class ; rdfs:subClassOf :Event .
+
+:givenName a owl:DatatypeProperty ; rdfs:domain :Person ; rdfs:range xsd:string .
+:familyName a owl:DatatypeProperty ; rdfs:domain :Person ; rdfs:range xsd:string .
+:birthYear a owl:DatatypeProperty ; rdfs:domain :Person ; rdfs:range xsd:integer .
+:deathYear a owl:DatatypeProperty ; rdfs:domain :Person ; rdfs:range xsd:integer .
+:eventYear a owl:DatatypeProperty ; rdfs:domain :Event ; rdfs:range xsd:integer .
+:eventMonth a owl:DatatypeProperty ; rdfs:domain :Event ; rdfs:range xsd:integer .
+:eventDay a owl:DatatypeProperty ; rdfs:domain :Event ; rdfs:range xsd:integer .
+
+:hasParent a owl:ObjectProperty ; rdfs:domain :Person ; rdfs:range :Person .
+:hasChild a owl:ObjectProperty ; rdfs:domain :Person ; rdfs:range :Person ; owl:inverseOf :hasParent .
+:hasFather a owl:ObjectProperty ; rdfs:subPropertyOf :hasParent ; rdfs:domain :Person ; rdfs:range :Male .
+:hasMother a owl:ObjectProperty ; rdfs:subPropertyOf :hasParent ; rdfs:domain :Person ; rdfs:range :Female .
+:hasSpouse a owl:ObjectProperty ; rdfs:domain :Person ; rdfs:range :Person ; a owl:SymmetricProperty .
+:hasAncestor a owl:ObjectProperty ; rdfs:domain :Person ; rdfs:range :Person ; a owl:TransitiveProperty .
+:hasParent rdfs:subPropertyOf :hasAncestor .
+:hasSibling a owl:ObjectProperty ; rdfs:domain :Person ; rdfs:range :Person ; a owl:SymmetricProperty .
+:hasBrother a owl:ObjectProperty ; rdfs:subPropertyOf :hasSibling ; rdfs:domain :Person ; rdfs:range :Male .
+:hasSister a owl:ObjectProperty ; rdfs:subPropertyOf :hasSibling ; rdfs:domain :Person ; rdfs:range :Female .
+
+:hasSubject a owl:ObjectProperty ; rdfs:domain :Event ; rdfs:range :Person .
+:hasParticipant a owl:ObjectProperty ; rdfs:domain :Event ; rdfs:range :Person .
+
+:hasGrandparent a owl:ObjectProperty ; rdfs:domain :Person ; rdfs:range :Person ; owl:propertyChainAxiom ( :hasParent :hasParent ) .
+:hasGreatGrandparent a owl:ObjectProperty ; rdfs:domain :Person ; rdfs:range :Person ; owl:propertyChainAxiom ( :hasParent :hasParent :hasParent ) .
+
+:victoria_rozhkov a :Person, :Female ; :givenName "victoria" ; :familyName "rozhkov" .
+:alexandra_rozhkov a :Person, :Female ; :givenName "alexandra" ; :familyName "rozhkov" .
+:vladimir_rozhkov a :Person, :Male ; :givenName "vladimir" ; :familyName "rozhkov" .
+:liana_golubov a :Person, :Female ; :givenName "liana" ; :familyName "golubov" .
+:vitaly_rozhkov a :Person, :Male ; :givenName "vitaly" ; :familyName "rozhkov" .
+:valentina_selezen a :Person, :Female ; :givenName "valentina" ; :familyName "selezen" .
+:xenia_rozhkov a :Person, :Female ; :givenName "xenia" ; :familyName "rozhkov" .
+:igor_golubov a :Person, :Male ; :givenName "igor" ; :familyName "golubov" .
+:elena_kolganov a :Person, :Female ; :givenName "elena" ; :familyName "kolganov" .
+:pavel_golubov a :Person, :Male ; :givenName "pavel" ; :familyName "golubov" .
+:eugenia_unknown_family_5 a :Person, :Female ; :givenName "eugenia" ; :familyName "unknown_family_5" .
+:kirill_golubov a :Person, :Male ; :givenName "kirill" ; :familyName "golubov" .
+:ivan_rozhkov a :Person, :Male ; :givenName "ivan" ; :familyName "rozhkov" .
+:nina_khomenko a :Person, :Female ; :givenName "nina" ; :familyName "khomenko" .
+:athanasius_rozhkov a :Person, :Male ; :givenName "athanasius" ; :familyName "rozhkov" .
+:alexandra_duyun a :Person, :Female ; :givenName "alexandra" ; :familyName "duyun" .
+:kupriyan_rozhkov a :Person, :Male ; :givenName "kupriyan" ; :familyName "rozhkov" .
+:savva_pripubigorilka a :Person, :Male ; :givenName "savva" ; :familyName "pripubigorilka" .
+:elizaveta_unknown_family_1 a :Person, :Female ; :givenName "elizaveta" ; :familyName "unknown_family_1" .
+:victor_golubov a :Person, :Male ; :givenName "victor" ; :familyName "golubov" .
+:valentina_goncharov a :Person, :Female ; :givenName "valentina" ; :familyName "goncharov" .
+:arina_unknown_family_2 a :Person, :Female ; :givenName "arina" ; :familyName "unknown_family_2" .
+:nikifor_golubov a :Person, :Male ; :givenName "nikifor" ; :familyName "golubov" .
+:maria_titov a :Person, :Female ; :givenName "maria" ; :familyName "titov" .
+:vasiliy_goncharov a :Person, :Male ; :givenName "vasiliy" ; :familyName "goncharov" .
+:peter_goncharov a :Person, :Male ; :givenName "peter" ; :familyName "goncharov" .
+:polina_unknown_family_3 a :Person, :Female ; :givenName "polina" ; :familyName "unknown_family_3" .
+:peter_titov a :Person, :Male ; :givenName "peter" ; :familyName "titov" .
+:natalia_klitsov a :Person, :Female ; :givenName "natalia" ; :familyName "klitsov" .
+:yefim_titov a :Person, :Male ; :givenName "yefim" ; :familyName "titov" .
+:daniil_klitsov a :Person, :Male ; :givenName "daniil" ; :familyName "klitsov" .
+:ekaterina_unknown_family_4 a :Person, :Female ; :givenName "ekaterina" ; :familyName "unknown_family_4" .
+:grigory_khomenko a :Person, :Male ; :givenName "grigory" ; :familyName "khomenko" .
+:peter_khomenko a :Person, :Male ; :givenName "peter" ; :familyName "khomenko" .
+:denis_unknown_family_4 a :Person, :Male ; :givenName "denis" ; :familyName "unknown_family_4" .
+:nikolay_rozhkov a :Person, :Male ; :givenName "nikolay" ; :familyName "rozhkov" .
+:lyubov_unknown_family_6 a :Person, :Female ; :givenName "lyubov" ; :familyName "unknown_family_6" .
+:mikhail_unknown_family_6 a :Person, :Male ; :givenName "mikhail" ; :familyName "unknown_family_6" .
+:sergey_rozhkov a :Person, :Male ; :givenName "sergey" ; :familyName "rozhkov" .
+:nadezhda_unknown_family_7 a :Person, :Female ; :givenName "nadezhda" ; :familyName "unknown_family_7" .
+:olga_rozhkov a :Person, :Female ; :givenName "olga" ; :familyName "rozhkov" .
+:sergey_unknown_family_9 a :Person, :Male ; :givenName "sergey" ; :familyName "unknown_family_9" .
+:semyon_unknown_family_9 a :Person, :Male ; :givenName "semyon" ; :familyName "unknown_family_9" .
+:ivan_unknown_family_9 a :Person, :Male ; :givenName "ivan" ; :familyName "unknown_family_9" .
+:alina_rozhkov a :Person, :Female ; :givenName "alina" ; :familyName "rozhkov" .
+:alexander_unknown_family_8 a :Person, :Male ; :givenName "alexander" ; :familyName "unknown_family_8" .
+:denis_unknown_family_8 a :Person, :Male ; :givenName "denis" ; :familyName "unknown_family_8" .
+:alexander_rozhkov a :Person, :Male ; :givenName "alexander" ; :familyName "rozhkov" .
+:svetlana_unknown_family_10 a :Person, :Female ; :givenName "svetlana" ; :familyName "unknown_family_10" .
+:eugenia_rozhkov a :Person, :Female ; :givenName "eugenia" ; :familyName "rozhkov" .
+:dmitriy_kurochka a :Person, :Male ; :givenName "dmitriy" ; :familyName "kurochka" .
+:sergey_kurochka a :Person, :Male ; :givenName "sergey" ; :familyName "kurochka" .
+:olga_artemiev a :Person, :Female ; :givenName "olga" ; :familyName "artemiev" .
+:natalia_artemiev a :Person, :Female ; :givenName "natalia" ; :familyName "artemiev" .
+:konstantin_unknown_family_11 a :Person, :Male ; :givenName "konstantin" ; :familyName "unknown_family_11" .
+:anastasia_unknown_family_11 a :Person, :Female ; :givenName "anastasia" ; :familyName "unknown_family_11" .
+:tatyana_kurochka a :Person, :Female ; :givenName "tatyana" ; :familyName "kurochka" .
+:peter_berezhnoy a :Person, :Male ; :givenName "peter" ; :familyName "berezhnoy" .
+:anastasia_berezhnoy a :Person, :Female ; :givenName "anastasia" ; :familyName "berezhnoy" .
+:andrey_berezhnoy a :Person, :Male ; :givenName "andrey" ; :familyName "berezhnoy" .
+:alexander_kurochka a :Person, :Male ; :givenName "alexander" ; :familyName "kurochka" .
+:valentina_slyusarev a :Person, :Female ; :givenName "valentina" ; :familyName "slyusarev" .
+:anna_unknown_family_12 a :Person, :Female ; :givenName "anna" ; :familyName "unknown_family_12" .
+:anatoliy_artemiev a :Person, :Male ; :givenName "anatoliy" ; :familyName "artemiev" .
+:raisa_unknown_family_13 a :Person, :Female ; :givenName "raisa" ; :familyName "unknown_family_13" .
+:ivan_unknown_family_13 a :Person, :Male ; :givenName "ivan" ; :familyName "unknown_family_13" .
+:anna_unknown_family_14 a :Person, :Female ; :givenName "anna" ; :familyName "unknown_family_14" .
+:vasiliy_kurochka a :Person, :Male ; :givenName "vasiliy" ; :familyName "kurochka" .
+:vasiliy_slyusarev a :Person, :Male ; :givenName "vasiliy" ; :familyName "slyusarev" .
+
+:birth_victoria_rozhkov_2002_6_11 a :BirthEvent ; :hasSubject :victoria_rozhkov ; :eventYear 2002 ; :eventMonth 6 ; :eventDay 11 .
+:victoria_rozhkov :birthYear 2002 .
+:birth_alexandra_rozhkov_2008_7_18 a :BirthEvent ; :hasSubject :alexandra_rozhkov ; :eventYear 2008 ; :eventMonth 7 ; :eventDay 18 .
+:alexandra_rozhkov :birthYear 2008 .
+:birth_vladimir_rozhkov_1972_6_21 a :BirthEvent ; :hasSubject :vladimir_rozhkov ; :eventYear 1972 ; :eventMonth 6 ; :eventDay 21 .
+:vladimir_rozhkov :birthYear 1972 .
+:birth_liana_golubov_1971_7_18 a :BirthEvent ; :hasSubject :liana_golubov ; :eventYear 1971 ; :eventMonth 7 ; :eventDay 18 .
+:liana_golubov :birthYear 1971 .
+:birth_vitaly_rozhkov_1971_5_15 a :BirthEvent ; :hasSubject :vitaly_rozhkov ; :eventYear 1971 ; :eventMonth 5 ; :eventDay 15 .
+:vitaly_rozhkov :birthYear 1971 .
+:birth_valentina_selezen_1980_12_31 a :BirthEvent ; :hasSubject :valentina_selezen ; :eventYear 1980 ; :eventMonth 12 ; :eventDay 31 .
+:valentina_selezen :birthYear 1980 .
+:birth_xenia_rozhkov_2007_10_16 a :BirthEvent ; :hasSubject :xenia_rozhkov ; :eventYear 2007 ; :eventMonth 10 ; :eventDay 16 .
+:xenia_rozhkov :birthYear 2007 .
+:birth_igor_golubov_1970_4_4 a :BirthEvent ; :hasSubject :igor_golubov ; :eventYear 1970 ; :eventMonth 4 ; :eventDay 4 .
+:igor_golubov :birthYear 1970 .
+:birth_elena_kolganov_1975_11_3 a :BirthEvent ; :hasSubject :elena_kolganov ; :eventYear 1975 ; :eventMonth 11 ; :eventDay 3 .
+:elena_kolganov :birthYear 1975 .
+:birth_pavel_golubov_1992_11_6 a :BirthEvent ; :hasSubject :pavel_golubov ; :eventYear 1992 ; :eventMonth 11 ; :eventDay 6 .
+:pavel_golubov :birthYear 1992 .
+:birth_eugenia_unknown_family_5_1995_1_9 a :BirthEvent ; :hasSubject :eugenia_unknown_family_5 ; :eventYear 1995 ; :eventMonth 1 ; :eventDay 9 .
+:eugenia_unknown_family_5 :birthYear 1995 .
+:birth_kirill_golubov_2023_4_21 a :BirthEvent ; :hasSubject :kirill_golubov ; :eventYear 2023 ; :eventMonth 4 ; :eventDay 21 .
+:kirill_golubov :birthYear 2023 .
+:birth_ivan_rozhkov_1941_1_1 a :BirthEvent ; :hasSubject :ivan_rozhkov ; :eventYear 1941 ; :eventMonth 1 ; :eventDay 1 .
+:ivan_rozhkov :birthYear 1941 .
+:birth_nina_khomenko_1943_2_2 a :BirthEvent ; :hasSubject :nina_khomenko ; :eventYear 1943 ; :eventMonth 2 ; :eventDay 2 .
+:nina_khomenko :birthYear 1943 .
+:birth_athanasius_rozhkov_1918_3_3 a :BirthEvent ; :hasSubject :athanasius_rozhkov ; :eventYear 1918 ; :eventMonth 3 ; :eventDay 3 .
+:athanasius_rozhkov :birthYear 1918 .
+:birth_alexandra_duyun_1920_4_4 a :BirthEvent ; :hasSubject :alexandra_duyun ; :eventYear 1920 ; :eventMonth 4 ; :eventDay 4 .
+:alexandra_duyun :birthYear 1920 .
+:birth_kupriyan_rozhkov_1895_5_5 a :BirthEvent ; :hasSubject :kupriyan_rozhkov ; :eventYear 1895 ; :eventMonth 5 ; :eventDay 5 .
+:kupriyan_rozhkov :birthYear 1895 .
+:birth_savva_pripubigorilka_1867_6_6 a :BirthEvent ; :hasSubject :savva_pripubigorilka ; :eventYear 1867 ; :eventMonth 6 ; :eventDay 6 .
+:savva_pripubigorilka :birthYear 1867 .
+:birth_elizaveta_unknown_family_1_1868_7_7 a :BirthEvent ; :hasSubject :elizaveta_unknown_family_1 ; :eventYear 1868 ; :eventMonth 7 ; :eventDay 7 .
+:elizaveta_unknown_family_1 :birthYear 1868 .
+:birth_victor_golubov_1943_8_8 a :BirthEvent ; :hasSubject :victor_golubov ; :eventYear 1943 ; :eventMonth 8 ; :eventDay 8 .
+:victor_golubov :birthYear 1943 .
+:birth_valentina_goncharov_1942_7_16 a :BirthEvent ; :hasSubject :valentina_goncharov ; :eventYear 1942 ; :eventMonth 7 ; :eventDay 16 .
+:valentina_goncharov :birthYear 1942 .
+:birth_arina_unknown_family_2_1920_10_9 a :BirthEvent ; :hasSubject :arina_unknown_family_2 ; :eventYear 1920 ; :eventMonth 10 ; :eventDay 9 .
+:arina_unknown_family_2 :birthYear 1920 .
+:birth_nikifor_golubov_1919_11_10 a :BirthEvent ; :hasSubject :nikifor_golubov ; :eventYear 1919 ; :eventMonth 11 ; :eventDay 10 .
+:nikifor_golubov :birthYear 1919 .
+:birth_maria_titov_1921_12_11 a :BirthEvent ; :hasSubject :maria_titov ; :eventYear 1921 ; :eventMonth 12 ; :eventDay 11 .
+:maria_titov :birthYear 1921 .
+:birth_vasiliy_goncharov_1920_1_12 a :BirthEvent ; :hasSubject :vasiliy_goncharov ; :eventYear 1920 ; :eventMonth 1 ; :eventDay 12 .
+:vasiliy_goncharov :birthYear 1920 .
+:birth_peter_goncharov_1893_2_13 a :BirthEvent ; :hasSubject :peter_goncharov ; :eventYear 1893 ; :eventMonth 2 ; :eventDay 13 .
+:peter_goncharov :birthYear 1893 .
+:birth_polina_unknown_family_3_1895_3_14 a :BirthEvent ; :hasSubject :polina_unknown_family_3 ; :eventYear 1895 ; :eventMonth 3 ; :eventDay 14 .
+:polina_unknown_family_3 :birthYear 1895 .
+:birth_peter_titov_1891_4_15 a :BirthEvent ; :hasSubject :peter_titov ; :eventYear 1891 ; :eventMonth 4 ; :eventDay 15 .
+:peter_titov :birthYear 1891 .
+:birth_natalia_klitsov_1892_5_16 a :BirthEvent ; :hasSubject :natalia_klitsov ; :eventYear 1892 ; :eventMonth 5 ; :eventDay 16 .
+:natalia_klitsov :birthYear 1892 .
+:birth_yefim_titov_1865_6_17 a :BirthEvent ; :hasSubject :yefim_titov ; :eventYear 1865 ; :eventMonth 6 ; :eventDay 17 .
+:yefim_titov :birthYear 1865 .
+:birth_daniil_klitsov_1866_7_18 a :BirthEvent ; :hasSubject :daniil_klitsov ; :eventYear 1866 ; :eventMonth 7 ; :eventDay 18 .
+:daniil_klitsov :birthYear 1866 .
+:birth_grigory_khomenko_1916_8_19 a :BirthEvent ; :hasSubject :grigory_khomenko ; :eventYear 1916 ; :eventMonth 8 ; :eventDay 19 .
+:grigory_khomenko :birthYear 1916 .
+:birth_ekaterina_unknown_family_4_1918_9_21 a :BirthEvent ; :hasSubject :ekaterina_unknown_family_4 ; :eventYear 1918 ; :eventMonth 9 ; :eventDay 21 .
+:ekaterina_unknown_family_4 :birthYear 1918 .
+:birth_peter_khomenko_1890_10_22 a :BirthEvent ; :hasSubject :peter_khomenko ; :eventYear 1890 ; :eventMonth 10 ; :eventDay 22 .
+:peter_khomenko :birthYear 1890 .
+:birth_denis_unknown_family_4_1891_11_23 a :BirthEvent ; :hasSubject :denis_unknown_family_4 ; :eventYear 1891 ; :eventMonth 11 ; :eventDay 23 .
+:denis_unknown_family_4 :birthYear 1891 .
+:birth_nikolay_rozhkov_1941_12_24 a :BirthEvent ; :hasSubject :nikolay_rozhkov ; :eventYear 1941 ; :eventMonth 12 ; :eventDay 24 .
+:nikolay_rozhkov :birthYear 1941 .
+:birth_lyubov_unknown_family_6_1945_1_25 a :BirthEvent ; :hasSubject :lyubov_unknown_family_6 ; :eventYear 1945 ; :eventMonth 1 ; :eventDay 25 .
+:lyubov_unknown_family_6 :birthYear 1945 .
+:birth_mikhail_unknown_family_6_1911_2_26 a :BirthEvent ; :hasSubject :mikhail_unknown_family_6 ; :eventYear 1911 ; :eventMonth 2 ; :eventDay 26 .
+:mikhail_unknown_family_6 :birthYear 1911 .
+:birth_sergey_rozhkov_1973_3_27 a :BirthEvent ; :hasSubject :sergey_rozhkov ; :eventYear 1973 ; :eventMonth 3 ; :eventDay 27 .
+:sergey_rozhkov :birthYear 1973 .
+:birth_nadezhda_unknown_family_7_1975_4_28 a :BirthEvent ; :hasSubject :nadezhda_unknown_family_7 ; :eventYear 1975 ; :eventMonth 4 ; :eventDay 28 .
+:nadezhda_unknown_family_7 :birthYear 1975 .
+:birth_olga_rozhkov_1990_5_29 a :BirthEvent ; :hasSubject :olga_rozhkov ; :eventYear 1990 ; :eventMonth 5 ; :eventDay 29 .
+:olga_rozhkov :birthYear 1990 .
+:birth_sergey_unknown_family_9_1990_6_30 a :BirthEvent ; :hasSubject :sergey_unknown_family_9 ; :eventYear 1990 ; :eventMonth 6 ; :eventDay 30 .
+:sergey_unknown_family_9 :birthYear 1990 .
+:birth_semyon_unknown_family_9_2010_7_31 a :BirthEvent ; :hasSubject :semyon_unknown_family_9 ; :eventYear 2010 ; :eventMonth 7 ; :eventDay 31 .
+:semyon_unknown_family_9 :birthYear 2010 .
+:birth_ivan_unknown_family_9_2012_8_31 a :BirthEvent ; :hasSubject :ivan_unknown_family_9 ; :eventYear 2012 ; :eventMonth 8 ; :eventDay 31 .
+:ivan_unknown_family_9 :birthYear 2012 .
+:birth_alina_rozhkov_1991_9_1 a :BirthEvent ; :hasSubject :alina_rozhkov ; :eventYear 1991 ; :eventMonth 9 ; :eventDay 1 .
+:alina_rozhkov :birthYear 1991 .
+:birth_alexander_unknown_family_8_1991_10_12 a :BirthEvent ; :hasSubject :alexander_unknown_family_8 ; :eventYear 1991 ; :eventMonth 10 ; :eventDay 12 .
+:alexander_unknown_family_8 :birthYear 1991 .
+:birth_denis_unknown_family_8_2009_11_3 a :BirthEvent ; :hasSubject :denis_unknown_family_8 ; :eventYear 2009 ; :eventMonth 11 ; :eventDay 3 .
+:denis_unknown_family_8 :birthYear 2009 .
+:birth_alexander_rozhkov_1974_12_3 a :BirthEvent ; :hasSubject :alexander_rozhkov ; :eventYear 1974 ; :eventMonth 12 ; :eventDay 3 .
+:alexander_rozhkov :birthYear 1974 .
+:birth_svetlana_unknown_family_10_1975_1_5 a :BirthEvent ; :hasSubject :svetlana_unknown_family_10 ; :eventYear 1975 ; :eventMonth 1 ; :eventDay 5 .
+:svetlana_unknown_family_10 :birthYear 1975 .
+:birth_eugenia_rozhkov_2000_2_6 a :BirthEvent ; :hasSubject :eugenia_rozhkov ; :eventYear 2000 ; :eventMonth 2 ; :eventDay 6 .
+:eugenia_rozhkov :birthYear 2000 .
+:birth_dmitriy_kurochka_2005_3_7 a :BirthEvent ; :hasSubject :dmitriy_kurochka ; :eventYear 2005 ; :eventMonth 3 ; :eventDay 7 .
+:dmitriy_kurochka :birthYear 2005 .
+:birth_sergey_kurochka_1978_4_8 a :BirthEvent ; :hasSubject :sergey_kurochka ; :eventYear 1978 ; :eventMonth 4 ; :eventDay 8 .
+:sergey_kurochka :birthYear 1978 .
+:birth_olga_artemiev_1980_5_9 a :BirthEvent ; :hasSubject :olga_artemiev ; :eventYear 1980 ; :eventMonth 5 ; :eventDay 9 .
+:olga_artemiev :birthYear 1980 .
+:birth_natalia_artemiev_1970_6_10 a :BirthEvent ; :hasSubject :natalia_artemiev ; :eventYear 1970 ; :eventMonth 6 ; :eventDay 10 .
+:natalia_artemiev :birthYear 1970 .
+:birth_konstantin_unknown_family_11_1970_7_11 a :BirthEvent ; :hasSubject :konstantin_unknown_family_11 ; :eventYear 1970 ; :eventMonth 7 ; :eventDay 11 .
+:konstantin_unknown_family_11 :birthYear 1970 .
+:birth_anastasia_unknown_family_11_1990_8_12 a :BirthEvent ; :hasSubject :anastasia_unknown_family_11 ; :eventYear 1990 ; :eventMonth 8 ; :eventDay 12 .
+:anastasia_unknown_family_11 :birthYear 1990 .
+:birth_tatyana_kurochka_1983_9_13 a :BirthEvent ; :hasSubject :tatyana_kurochka ; :eventYear 1983 ; :eventMonth 9 ; :eventDay 13 .
+:tatyana_kurochka :birthYear 1983 .
+:birth_peter_berezhnoy_1975_10_14 a :BirthEvent ; :hasSubject :peter_berezhnoy ; :eventYear 1975 ; :eventMonth 10 ; :eventDay 14 .
+:peter_berezhnoy :birthYear 1975 .
+:birth_anastasia_berezhnoy_2014_11_15 a :BirthEvent ; :hasSubject :anastasia_berezhnoy ; :eventYear 2014 ; :eventMonth 11 ; :eventDay 15 .
+:anastasia_berezhnoy :birthYear 2014 .
+:birth_andrey_berezhnoy_2008_12_16 a :BirthEvent ; :hasSubject :andrey_berezhnoy ; :eventYear 2008 ; :eventMonth 12 ; :eventDay 16 .
+:andrey_berezhnoy :birthYear 2008 .
+:birth_alexander_kurochka_1948_1_17 a :BirthEvent ; :hasSubject :alexander_kurochka ; :eventYear 1948 ; :eventMonth 1 ; :eventDay 17 .
+:alexander_kurochka :birthYear 1948 .
+:birth_valentina_slyusarev_1949_9_15 a :BirthEvent ; :hasSubject :valentina_slyusarev ; :eventYear 1949 ; :eventMonth 9 ; :eventDay 15 .
+:valentina_slyusarev :birthYear 1949 .
+:birth_anna_unknown_family_12_1910_3_18 a :BirthEvent ; :hasSubject :anna_unknown_family_12 ; :eventYear 1910 ; :eventMonth 3 ; :eventDay 18 .
+:anna_unknown_family_12 :birthYear 1910 .
+:birth_anatoliy_artemiev_1945_4_19 a :BirthEvent ; :hasSubject :anatoliy_artemiev ; :eventYear 1945 ; :eventMonth 4 ; :eventDay 19 .
+:anatoliy_artemiev :birthYear 1945 .
+:birth_raisa_unknown_family_13_1946_5_20 a :BirthEvent ; :hasSubject :raisa_unknown_family_13 ; :eventYear 1946 ; :eventMonth 5 ; :eventDay 20 .
+:raisa_unknown_family_13 :birthYear 1946 .
+:birth_ivan_unknown_family_13_1910_6_21 a :BirthEvent ; :hasSubject :ivan_unknown_family_13 ; :eventYear 1910 ; :eventMonth 6 ; :eventDay 21 .
+:ivan_unknown_family_13 :birthYear 1910 .
+:birth_anna_unknown_family_14_1912_7_22 a :BirthEvent ; :hasSubject :anna_unknown_family_14 ; :eventYear 1912 ; :eventMonth 7 ; :eventDay 22 .
+:anna_unknown_family_14 :birthYear 1912 .
+
+:death_ivan_rozhkov_2001_3_1 a :DeathEvent ; :hasSubject :ivan_rozhkov ; :eventYear 2001 ; :eventMonth 3 ; :eventDay 1 .
+:ivan_rozhkov :deathYear 2001 .
+:death_nina_khomenko_2009_4_2 a :DeathEvent ; :hasSubject :nina_khomenko ; :eventYear 2009 ; :eventMonth 4 ; :eventDay 2 .
+:nina_khomenko :deathYear 2009 .
+:death_athanasius_rozhkov_1988_5_3 a :DeathEvent ; :hasSubject :athanasius_rozhkov ; :eventYear 1988 ; :eventMonth 5 ; :eventDay 3 .
+:athanasius_rozhkov :deathYear 1988 .
+:death_alexandra_duyun_1993_6_4 a :DeathEvent ; :hasSubject :alexandra_duyun ; :eventYear 1993 ; :eventMonth 6 ; :eventDay 4 .
+:alexandra_duyun :deathYear 1993 .
+:death_kupriyan_rozhkov_1942_7_5 a :DeathEvent ; :hasSubject :kupriyan_rozhkov ; :eventYear 1942 ; :eventMonth 7 ; :eventDay 5 .
+:kupriyan_rozhkov :deathYear 1942 .
+:death_savva_pripubigorilka_1932_8_6 a :DeathEvent ; :hasSubject :savva_pripubigorilka ; :eventYear 1932 ; :eventMonth 8 ; :eventDay 6 .
+:savva_pripubigorilka :deathYear 1932 .
+:death_elizaveta_unknown_family_1_1935_9_7 a :DeathEvent ; :hasSubject :elizaveta_unknown_family_1 ; :eventYear 1935 ; :eventMonth 9 ; :eventDay 7 .
+:elizaveta_unknown_family_1 :deathYear 1935 .
+:death_victor_golubov_2002_10_4 a :DeathEvent ; :hasSubject :victor_golubov ; :eventYear 2002 ; :eventMonth 10 ; :eventDay 4 .
+:victor_golubov :deathYear 2002 .
+:death_arina_unknown_family_2_1981_11_9 a :DeathEvent ; :hasSubject :arina_unknown_family_2 ; :eventYear 1981 ; :eventMonth 11 ; :eventDay 9 .
+:arina_unknown_family_2 :deathYear 1981 .
+:death_nikifor_golubov_1980_12_10 a :DeathEvent ; :hasSubject :nikifor_golubov ; :eventYear 1980 ; :eventMonth 12 ; :eventDay 10 .
+:nikifor_golubov :deathYear 1980 .
+:death_maria_titov_1998_1_11 a :DeathEvent ; :hasSubject :maria_titov ; :eventYear 1998 ; :eventMonth 1 ; :eventDay 11 .
+:maria_titov :deathYear 1998 .
+:death_vasiliy_goncharov_1989_2_12 a :DeathEvent ; :hasSubject :vasiliy_goncharov ; :eventYear 1989 ; :eventMonth 2 ; :eventDay 12 .
+:vasiliy_goncharov :deathYear 1989 .
+:death_peter_goncharov_1971_3_13 a :DeathEvent ; :hasSubject :peter_goncharov ; :eventYear 1971 ; :eventMonth 3 ; :eventDay 13 .
+:peter_goncharov :deathYear 1971 .
+:death_polina_unknown_family_3_1975_4_14 a :DeathEvent ; :hasSubject :polina_unknown_family_3 ; :eventYear 1975 ; :eventMonth 4 ; :eventDay 14 .
+:polina_unknown_family_3 :deathYear 1975 .
+:death_peter_titov_1961_5_15 a :DeathEvent ; :hasSubject :peter_titov ; :eventYear 1961 ; :eventMonth 5 ; :eventDay 15 .
+:peter_titov :deathYear 1961 .
+:death_natalia_klitsov_1967_6_16 a :DeathEvent ; :hasSubject :natalia_klitsov ; :eventYear 1967 ; :eventMonth 6 ; :eventDay 16 .
+:natalia_klitsov :deathYear 1967 .
+:death_yefim_titov_1941_7_17 a :DeathEvent ; :hasSubject :yefim_titov ; :eventYear 1941 ; :eventMonth 7 ; :eventDay 17 .
+:yefim_titov :deathYear 1941 .
+:death_daniil_klitsov_1934_8_18 a :DeathEvent ; :hasSubject :daniil_klitsov ; :eventYear 1934 ; :eventMonth 8 ; :eventDay 18 .
+:daniil_klitsov :deathYear 1934 .
+:death_grigory_khomenko_1992_9_19 a :DeathEvent ; :hasSubject :grigory_khomenko ; :eventYear 1992 ; :eventMonth 9 ; :eventDay 19 .
+:grigory_khomenko :deathYear 1992 .
+:death_ekaterina_unknown_family_4_1999_10_21 a :DeathEvent ; :hasSubject :ekaterina_unknown_family_4 ; :eventYear 1999 ; :eventMonth 10 ; :eventDay 21 .
+:ekaterina_unknown_family_4 :deathYear 1999 .
+:death_peter_khomenko_1955_11_22 a :DeathEvent ; :hasSubject :peter_khomenko ; :eventYear 1955 ; :eventMonth 11 ; :eventDay 22 .
+:peter_khomenko :deathYear 1955 .
+:death_denis_unknown_family_4_1954_12_23 a :DeathEvent ; :hasSubject :denis_unknown_family_4 ; :eventYear 1954 ; :eventMonth 12 ; :eventDay 23 .
+:denis_unknown_family_4 :deathYear 1954 .
+:death_nikolay_rozhkov_2000_1_24 a :DeathEvent ; :hasSubject :nikolay_rozhkov ; :eventYear 2000 ; :eventMonth 1 ; :eventDay 24 .
+:nikolay_rozhkov :deathYear 2000 .
+:death_mikhail_unknown_family_6_1979_2_26 a :DeathEvent ; :hasSubject :mikhail_unknown_family_6 ; :eventYear 1979 ; :eventMonth 2 ; :eventDay 26 .
+:mikhail_unknown_family_6 :deathYear 1979 .
+:death_alexander_kurochka_2017_3_17 a :DeathEvent ; :hasSubject :alexander_kurochka ; :eventYear 2017 ; :eventMonth 3 ; :eventDay 17 .
+:alexander_kurochka :deathYear 2017 .
+:death_anna_unknown_family_12_2017_4_18 a :DeathEvent ; :hasSubject :anna_unknown_family_12 ; :eventYear 2017 ; :eventMonth 4 ; :eventDay 18 .
+:anna_unknown_family_12 :deathYear 2017 .
+:death_anatoliy_artemiev_1995_5_19 a :DeathEvent ; :hasSubject :anatoliy_artemiev ; :eventYear 1995 ; :eventMonth 5 ; :eventDay 19 .
+:anatoliy_artemiev :deathYear 1995 .
+:death_ivan_unknown_family_13_1980_6_21 a :DeathEvent ; :hasSubject :ivan_unknown_family_13 ; :eventYear 1980 ; :eventMonth 6 ; :eventDay 21 .
+:ivan_unknown_family_13 :deathYear 1980 .
+:death_anna_unknown_family_14_2015_3_5 a :DeathEvent ; :hasSubject :anna_unknown_family_14 ; :eventYear 2015 ; :eventMonth 3 ; :eventDay 5 .
+:anna_unknown_family_14 :deathYear 2015 .
+
+:victoria_rozhkov :hasParent :vladimir_rozhkov .
+:victoria_rozhkov :hasParent :liana_golubov .
+:alexandra_rozhkov :hasParent :vladimir_rozhkov .
+:alexandra_rozhkov :hasParent :liana_golubov .
+:liana_golubov :hasParent :valentina_goncharov .
+:liana_golubov :hasParent :victor_golubov .
+:igor_golubov :hasParent :valentina_goncharov .
+:igor_golubov :hasParent :victor_golubov .
+:vladimir_rozhkov :hasParent :ivan_rozhkov .
+:vladimir_rozhkov :hasParent :nina_khomenko .
+:vitaly_rozhkov :hasParent :ivan_rozhkov .
+:vitaly_rozhkov :hasParent :nina_khomenko .
+:valentina_goncharov :hasParent :maria_titov .
+:valentina_goncharov :hasParent :vasiliy_goncharov .
+:victor_golubov :hasParent :arina_unknown_family_2 .
+:victor_golubov :hasParent :nikifor_golubov .
+:ivan_rozhkov :hasParent :alexandra_duyun .
+:ivan_rozhkov :hasParent :athanasius_rozhkov .
+:nikolay_rozhkov :hasParent :alexandra_duyun .
+:nikolay_rozhkov :hasParent :athanasius_rozhkov .
+:nina_khomenko :hasParent :ekaterina_unknown_family_4 .
+:nina_khomenko :hasParent :grigory_khomenko .
+:vasiliy_goncharov :hasParent :polina_unknown_family_3 .
+:vasiliy_goncharov :hasParent :peter_goncharov .
+:maria_titov :hasParent :natalia_klitsov .
+:maria_titov :hasParent :peter_titov .
+:athanasius_rozhkov :hasParent :kupriyan_rozhkov .
+:kupriyan_rozhkov :hasParent :savva_pripubigorilka .
+:kupriyan_rozhkov :hasParent :elizaveta_unknown_family_1 .
+:peter_titov :hasParent :yefim_titov .
+:natalia_klitsov :hasParent :daniil_klitsov .
+:ekaterina_unknown_family_4 :hasParent :denis_unknown_family_4 .
+:grigory_khomenko :hasParent :peter_khomenko .
+:xenia_rozhkov :hasParent :valentina_selezen .
+:xenia_rozhkov :hasParent :vitaly_rozhkov .
+:pavel_golubov :hasParent :igor_golubov .
+:pavel_golubov :hasParent :elena_kolganov .
+:kirill_golubov :hasParent :pavel_golubov .
+:kirill_golubov :hasParent :eugenia_unknown_family_5 .
+:sergey_rozhkov :hasParent :nikolay_rozhkov .
+:sergey_rozhkov :hasParent :lyubov_unknown_family_6 .
+:alexander_rozhkov :hasParent :nikolay_rozhkov .
+:alexander_rozhkov :hasParent :lyubov_unknown_family_6 .
+:lyubov_unknown_family_6 :hasParent :mikhail_unknown_family_6 .
+:eugenia_rozhkov :hasParent :alexander_rozhkov .
+:eugenia_rozhkov :hasParent :svetlana_unknown_family_10 .
+:alina_rozhkov :hasParent :sergey_rozhkov .
+:alina_rozhkov :hasParent :nadezhda_unknown_family_7 .
+:olga_rozhkov :hasParent :sergey_rozhkov .
+:olga_rozhkov :hasParent :nadezhda_unknown_family_7 .
+:semyon_unknown_family_9 :hasParent :sergey_unknown_family_9 .
+:semyon_unknown_family_9 :hasParent :olga_rozhkov .
+:ivan_unknown_family_9 :hasParent :sergey_unknown_family_9 .
+:ivan_unknown_family_9 :hasParent :olga_rozhkov .
+:denis_unknown_family_8 :hasParent :alexander_unknown_family_8 .
+:denis_unknown_family_8 :hasParent :alina_rozhkov .
+:dmitriy_kurochka :hasParent :sergey_kurochka .
+:dmitriy_kurochka :hasParent :olga_artemiev .
+:sergey_kurochka :hasParent :alexander_kurochka .
+:sergey_kurochka :hasParent :valentina_slyusarev .
+:tatyana_kurochka :hasParent :alexander_kurochka .
+:tatyana_kurochka :hasParent :valentina_slyusarev .
+:olga_artemiev :hasParent :anatoliy_artemiev .
+:olga_artemiev :hasParent :raisa_unknown_family_13 .
+:natalia_artemiev :hasParent :anatoliy_artemiev .
+:natalia_artemiev :hasParent :raisa_unknown_family_13 .
+:raisa_unknown_family_13 :hasParent :ivan_unknown_family_13 .
+:raisa_unknown_family_13 :hasParent :anna_unknown_family_14 .
+:anastasia_unknown_family_11 :hasParent :natalia_artemiev .
+:anastasia_unknown_family_11 :hasParent :konstantin_unknown_family_11 .
+:andrey_berezhnoy :hasParent :tatyana_kurochka .
+:andrey_berezhnoy :hasParent :peter_berezhnoy .
+:anastasia_berezhnoy :hasParent :tatyana_kurochka .
+:anastasia_berezhnoy :hasParent :peter_berezhnoy .
+:valentina_slyusarev :hasParent :vasiliy_slyusarev .
+:valentina_slyusarev :hasParent :anna_unknown_family_12 .
+:alexander_kurochka :hasParent :vasiliy_kurochka .
+
+:marriage_vladimir_rozhkov_liana_golubov_1993_10_30 a :MarriageEvent ; :hasParticipant :vladimir_rozhkov, :liana_golubov ; :eventYear 1993 ; :eventMonth 10 ; :eventDay 30 .
+:vladimir_rozhkov :hasSpouse :liana_golubov .
+:marriage_vitaly_rozhkov_valentina_selezen_1994_8_31 a :MarriageEvent ; :hasParticipant :vitaly_rozhkov, :valentina_selezen ; :eventYear 1994 ; :eventMonth 8 ; :eventDay 31 .
+:vitaly_rozhkov :hasSpouse :valentina_selezen .
+:marriage_igor_golubov_elena_kolganov_1995_9_1 a :MarriageEvent ; :hasParticipant :igor_golubov, :elena_kolganov ; :eventYear 1995 ; :eventMonth 9 ; :eventDay 1 .
+:igor_golubov :hasSpouse :elena_kolganov .
+:marriage_alexander_rozhkov_svetlana_unknown_family_10_1996_10_2 a :MarriageEvent ; :hasParticipant :alexander_rozhkov, :svetlana_unknown_family_10 ; :eventYear 1996 ; :eventMonth 10 ; :eventDay 2 .
+:alexander_rozhkov :hasSpouse :svetlana_unknown_family_10 .
+:marriage_sergey_rozhkov_nadezhda_unknown_family_7_1997_11_3 a :MarriageEvent ; :hasParticipant :sergey_rozhkov, :nadezhda_unknown_family_7 ; :eventYear 1997 ; :eventMonth 11 ; :eventDay 3 .
+:sergey_rozhkov :hasSpouse :nadezhda_unknown_family_7 .
+:marriage_alexander_unknown_family_8_alina_rozhkov_2010_12_4 a :MarriageEvent ; :hasParticipant :alexander_unknown_family_8, :alina_rozhkov ; :eventYear 2010 ; :eventMonth 12 ; :eventDay 4 .
+:alexander_unknown_family_8 :hasSpouse :alina_rozhkov .
+:marriage_sergey_unknown_family_9_olga_rozhkov_2014_1_5 a :MarriageEvent ; :hasParticipant :sergey_unknown_family_9, :olga_rozhkov ; :eventYear 2014 ; :eventMonth 1 ; :eventDay 5 .
+:sergey_unknown_family_9 :hasSpouse :olga_rozhkov .
+:marriage_pavel_golubov_eugenia_unknown_family_5_2018_2_6 a :MarriageEvent ; :hasParticipant :pavel_golubov, :eugenia_unknown_family_5 ; :eventYear 2018 ; :eventMonth 2 ; :eventDay 6 .
+:pavel_golubov :hasSpouse :eugenia_unknown_family_5 .
+:marriage_ivan_rozhkov_nina_khomenko_1970_3_7 a :MarriageEvent ; :hasParticipant :ivan_rozhkov, :nina_khomenko ; :eventYear 1970 ; :eventMonth 3 ; :eventDay 7 .
+:ivan_rozhkov :hasSpouse :nina_khomenko .
+:marriage_victor_golubov_valentina_goncharov_1971_4_8 a :MarriageEvent ; :hasParticipant :victor_golubov, :valentina_goncharov ; :eventYear 1971 ; :eventMonth 4 ; :eventDay 8 .
+:victor_golubov :hasSpouse :valentina_goncharov .
+:marriage_nikolay_rozhkov_lyubov_unknown_family_6_1972_5_9 a :MarriageEvent ; :hasParticipant :nikolay_rozhkov, :lyubov_unknown_family_6 ; :eventYear 1972 ; :eventMonth 5 ; :eventDay 9 .
+:nikolay_rozhkov :hasSpouse :lyubov_unknown_family_6 .
+:marriage_athanasius_rozhkov_alexandra_duyun_1938_5_10 a :MarriageEvent ; :hasParticipant :athanasius_rozhkov, :alexandra_duyun ; :eventYear 1938 ; :eventMonth 5 ; :eventDay 10 .
+:athanasius_rozhkov :hasSpouse :alexandra_duyun .
+:marriage_grigory_khomenko_ekaterina_unknown_family_4_1934_6_11 a :MarriageEvent ; :hasParticipant :grigory_khomenko, :ekaterina_unknown_family_4 ; :eventYear 1934 ; :eventMonth 6 ; :eventDay 11 .
+:grigory_khomenko :hasSpouse :ekaterina_unknown_family_4 .
+:marriage_vasiliy_goncharov_maria_titov_1935_6_12 a :MarriageEvent ; :hasParticipant :vasiliy_goncharov, :maria_titov ; :eventYear 1935 ; :eventMonth 6 ; :eventDay 12 .
+:vasiliy_goncharov :hasSpouse :maria_titov .
+:marriage_nikifor_golubov_arina_unknown_family_2_1930_7_13 a :MarriageEvent ; :hasParticipant :nikifor_golubov, :arina_unknown_family_2 ; :eventYear 1930 ; :eventMonth 7 ; :eventDay 13 .
+:nikifor_golubov :hasSpouse :arina_unknown_family_2 .
+:marriage_peter_goncharov_polina_unknown_family_3_1919_7_13 a :MarriageEvent ; :hasParticipant :peter_goncharov, :polina_unknown_family_3 ; :eventYear 1919 ; :eventMonth 7 ; :eventDay 13 .
+:peter_goncharov :hasSpouse :polina_unknown_family_3 .
+:marriage_peter_titov_natalia_klitsov_1918_8_14 a :MarriageEvent ; :hasParticipant :peter_titov, :natalia_klitsov ; :eventYear 1918 ; :eventMonth 8 ; :eventDay 14 .
+:peter_titov :hasSpouse :natalia_klitsov .
+:marriage_savva_pripubigorilka_elizaveta_unknown_family_1_1898_8_15 a :MarriageEvent ; :hasParticipant :savva_pripubigorilka, :elizaveta_unknown_family_1 ; :eventYear 1898 ; :eventMonth 8 ; :eventDay 15 .
+:savva_pripubigorilka :hasSpouse :elizaveta_unknown_family_1 .
+:marriage_sergey_kurochka_olga_artemiev_2002_9_5 a :MarriageEvent ; :hasParticipant :sergey_kurochka, :olga_artemiev ; :eventYear 2002 ; :eventMonth 9 ; :eventDay 5 .
+:sergey_kurochka :hasSpouse :olga_artemiev .
+:marriage_konstantin_unknown_family_11_natalia_artemiev_1995_9_6 a :MarriageEvent ; :hasParticipant :konstantin_unknown_family_11, :natalia_artemiev ; :eventYear 1995 ; :eventMonth 9 ; :eventDay 6 .
+:konstantin_unknown_family_11 :hasSpouse :natalia_artemiev .
+:marriage_peter_berezhnoy_tatyana_kurochka_2005_10_7 a :MarriageEvent ; :hasParticipant :peter_berezhnoy, :tatyana_kurochka ; :eventYear 2005 ; :eventMonth 10 ; :eventDay 7 .
+:peter_berezhnoy :hasSpouse :tatyana_kurochka .
+:marriage_anatoliy_artemiev_raisa_unknown_family_13_1979_11_8 a :MarriageEvent ; :hasParticipant :anatoliy_artemiev, :raisa_unknown_family_13 ; :eventYear 1979 ; :eventMonth 11 ; :eventDay 8 .
+:anatoliy_artemiev :hasSpouse :raisa_unknown_family_13 .
+:marriage_alexander_kurochka_valentina_slyusarev_1976_12_9 a :MarriageEvent ; :hasParticipant :alexander_kurochka, :valentina_slyusarev ; :eventYear 1976 ; :eventMonth 12 ; :eventDay 9 .
+:alexander_kurochka :hasSpouse :valentina_slyusarev .
+:marriage_vasiliy_slyusarev_anna_unknown_family_12_1946_1_10 a :MarriageEvent ; :hasParticipant :vasiliy_slyusarev, :anna_unknown_family_12 ; :eventYear 1946 ; :eventMonth 1 ; :eventDay 10 .
+:vasiliy_slyusarev :hasSpouse :anna_unknown_family_12 .
+:marriage_ivan_unknown_family_13_anna_unknown_family_14_1943_2_11 a :MarriageEvent ; :hasParticipant :ivan_unknown_family_13, :anna_unknown_family_14 ; :eventYear 1943 ; :eventMonth 2 ; :eventDay 11 .
+:ivan_unknown_family_13 :hasSpouse :anna_unknown_family_14 .
+
+:divorce_vitaly_rozhkov_valentina_selezen_2010_4_5 a :DivorceEvent ; :hasParticipant :vitaly_rozhkov, :valentina_selezen ; :eventYear 2010 ; :eventMonth 4 ; :eventDay 5 .
+
